@@ -13,11 +13,12 @@ body {
     align-items: center;
     padding: 20px;
     position: relative;
+    overflow-x: hidden;
 }
 
 body::before {
     content: '';
-    position: absolute;
+    position: fixed;
     top: -50%;
     right: -20%;
     width: 600px;
@@ -29,7 +30,7 @@ body::before {
 
 body::after {
     content: '';
-    position: absolute;
+    position: fixed;
     bottom: -30%;
     left: -10%;
     width: 500px;
